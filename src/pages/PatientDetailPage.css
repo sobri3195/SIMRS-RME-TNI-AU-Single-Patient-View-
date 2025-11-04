@@ -1,0 +1,99 @@
+.patient-detail-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.patient-header {
+  margin-bottom: var(--spacing-xl);
+}
+
+.patient-basic-info {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+}
+
+.patient-avatar {
+  flex-shrink: 0;
+}
+
+.avatar-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.patient-details h1 {
+  margin-bottom: var(--spacing-xs);
+}
+
+.patient-meta {
+  display: flex;
+  gap: var(--spacing-sm);
+  color: var(--color-gray-600);
+  font-size: 0.875rem;
+  flex-wrap: wrap;
+}
+
+.allergy-banner {
+  background-color: #fef3c7;
+  border: 1px solid #fde047;
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-top: var(--spacing-md);
+  color: #92400e;
+}
+
+.tab-content {
+  margin-top: var(--spacing-lg);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.info-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.info-label {
+  font-size: 0.75rem;
+  color: var(--color-gray-600);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.info-value {
+  font-size: 0.875rem;
+  color: var(--color-gray-900);
+}
+
+.condition-list {
+  margin-top: var(--spacing-md);
+}
+
+.condition-item {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.condition-item:last-child {
+  border-bottom: none;
+}
